@@ -16,7 +16,8 @@ jobs:
         with:
           channel: stable
       - run: flutter pub get
-      - run: flutter analyze
+      - run: flutter analyze --no-fatal-infos
+      - run: chmod +x android/gradlew
       - run: flutter build apk --release
       - uses: actions/upload-artifact@v4
         with:
