@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tapin_navy_dark">#0B1A33</color>
+    <color name="tapin_navy">#0E4256</color>
+    <color name="tapin_teal">#2DD4BF</color>
+    <color name="tapin_teal_dark">#0EA5A0</color>
+    <color name="tapin_white">#FFFFFF</color>
+</resources>
